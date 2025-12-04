@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display;:wght@400;500&family=Playfair+Display:wght@600&display=swap');
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+}
+
+body, p, a, li {
+  font-family: 'Playfair Display', serif;
+}
+
+
+body {
+  background-color: #f8f9fa; 
+  color: #212529;
+  margin: 0;
+  padding: 0;
+}
+
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-size: 1.3rem;
+  color: #f8f9fa !important;
+}
+
+.nav-link, .dropdown-item {
+  font-weight: 500;
+}

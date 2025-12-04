@@ -1,0 +1,60 @@
+.job-verification {
+  padding: 30px;
+  background: #f9fafc;
+  min-height: 100vh;
+  color: #333;
+}
+
+.job-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.job-table th, .job-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.job-table th {
+  background-color: #1f2328;
+  color: white;
+}
+
+.job-table tr:hover {
+  background-color: #f3f3f3;
+  cursor: pointer;
+}
+
+.verify-btn {
+  padding: 6px 10px;
+  background-color: #008c4a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.verify-btn:hover {
+  background-color: #006c38;
+}
+
+.verified {
+  color: green;
+  font-weight: bold;
+}
+
+.not-verified {
+  color: red;
+  font-weight: bold;
+}
+
+.job-details {
+  margin-top: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}

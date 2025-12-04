@@ -1,0 +1,10 @@
+.navbar {
+  font-family: 'Playfair Display', serif;
+}
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+.table thead {
+  background-color: #f8f9fa;
+}
